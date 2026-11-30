@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## [v2.1.2](https://github.com/puppetlabs/ruby-pwsh/tree/v2.1.2) - 2026-11-30
+
+[Full Changelog](https://github.com/puppetlabs/ruby-pwsh/compare/v2.1.1...v2.1.2)
+
+### Fixed
+
+- Speed up DSC calls: pipe drain, environment reset, Test first in resource mode [#400](https://github.com/puppetlabs/ruby-pwsh/pull/400) ([Clebam](https://github.com/Clebam))
+- fix: ignore unmanaged fields when comparing embedded CIM instances [#397](https://github.com/puppetlabs/ruby-pwsh/pull/397) ([Clebam](https://github.com/Clebam))
+- fix: allow empty string comparison [#384](https://github.com/puppetlabs/ruby-pwsh/pull/384) ([Clebam](https://github.com/Clebam))
+
 ## [v2.1.1](https://github.com/puppetlabs/ruby-pwsh/tree/v2.1.1) - 2026-09-07
 
 [Full Changelog](https://github.com/puppetlabs/ruby-pwsh/compare/v2.1.0...v2.1.1)
